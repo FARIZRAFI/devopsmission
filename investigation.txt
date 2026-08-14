@@ -1,0 +1,8 @@
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           875M  3.8M  871M   1% /run
+/dev/sda2        25G   17G  6.8G  71% /
+tmpfs           2.2G  1.1M  2.2G   1% /dev/shm
+tmpfs           2.2G  1.1M  2.2G   1% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           438M   80K  437M   1% /run/user/1000
